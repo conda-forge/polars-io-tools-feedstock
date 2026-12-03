@@ -1,13 +1,13 @@
 context:
-  version: "0.3.0"
+  version: "0.4.0"
 
 package:
   name: polars-io-tools
   version: ${{ version }}
 
 source:
-  url: https://files.pythonhosted.org/packages/1c/04/501b45cd12adff47b6a660de395f994fad04fe4e414f4ede3bc02c4c3a84/polars_io_tools-${{ version }}.tar.gz
-  sha256: e0d2cc7ccb55f70d7ddb39cde31abbbc0754d902f5ab719d06f3f21014d0d48e
+  url: https://files.pythonhosted.org/packages/6c/99/53440cca53f881f422cfda9298ca1d529a9c92ba96956671528fa3d5dc83/polars_io_tools-${{ version }}.tar.gz
+  sha256: efb96ebb600cc4b9181edafc2013ce37a327c60c3f162f9ed9981b92902a8e56
 
 build:
   number: 0
